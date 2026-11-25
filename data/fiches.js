@@ -51,7 +51,7 @@ const FICHES = [
   
   {
     titre: "Why did you redeem it",
-    categorie: "Bons Pans",
+    categorie: "Bons Plans",
     texte: "Why did you redeem it?",
     auteur: "Mayssa"
   },
@@ -167,12 +167,23 @@ const FICHES = [
     texte: "Bonne chance a cause du nombre d'eleve dans la classe",
     auteur: "Amine"
   },
+
+{
+    titre: "2027",
+    categorie: "Motivation",
+    texte: "Take my advice, live a better life",
+    auteur: "Mayssa"
+  },
+  
 {
     titre: "GitHub",
     categorie: "Études",
     texte: "La facilite",
     auteur: "Moi Meme"
   },
+
+
+
 {
     titre: "ELDEN RING",
     categorie: "JEU",
