@@ -164,7 +164,7 @@ const FICHES = [
 {
     titre: "Suivez en classe",
     categorie: "Etudes",
-    texte: "keep calm and git hub",
+    texte: "keep calm and git hub (reviser plus pas stresser) ",
     auteur: "Hana"
   },
 {
