@@ -168,18 +168,19 @@ const FICHES = [
     auteur: "Amine"
   },
 
-{
-    titre: "2027",
-    categorie: "Motivation",
-    texte: "Take my advice, live a better life",
-    auteur: "Mayssa"
-  },
   
 {
     titre: "GitHub",
     categorie: "Études",
     texte: "La facilite",
     auteur: "Moi Meme"
+  },
+
+{
+    titre: "2027",
+    categorie: "Motivation",
+    texte: "Take my advice, live a better life",
+    auteur: "Mayssa"
   },
 
 
