@@ -15,7 +15,12 @@
    ============================================================= */
 
 const FICHES = [
-
+  {
+    titre: "Les bons coins de nourriture",
+    categorie: "Pause du Midi",
+    texte: "L'Ardoise est un bon restaurant pas loin",
+    auteur: "Abdelkrim"
+  },
   {
     titre: "Je veux rentrer chez moi",
     categorie: "TIIBT",
