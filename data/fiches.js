@@ -173,6 +173,12 @@ const FICHES = [
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
 {
+    titre: "Suivez en classe",
+    categorie: "Etudes",
+    texte: "keep calm and git hub (reviser plus pas stresser) ",
+    auteur: "Hana"
+  },
+{
     titre: "Communication",
     categorie: "Matiere",
     texte: "Bonne chance a cause du nombre d'eleve dans la classe",
