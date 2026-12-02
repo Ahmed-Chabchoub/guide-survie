@@ -34,7 +34,12 @@ const FICHES = [
     texte: "Trump est un pedophile.",
     auteur: "Amine"
   },
-
+  {
+    titre: "organisation",
+    categorie: "Vie pratique",
+    texte: "Il faut bien s'oganiser dans ses études pour mieux progresser.",
+    auteur: "Molka"
+  },
   {
     titre: "Medusa",
     categorie: "Chanson",
