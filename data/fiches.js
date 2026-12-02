@@ -177,7 +177,7 @@ const FICHES = [
   },
 
 {
-    titre: "2027",
+    titre: "My advice",
     categorie: "Motivation",
     texte: "Take my advice, live a better life",
     auteur: "Mayssa"
