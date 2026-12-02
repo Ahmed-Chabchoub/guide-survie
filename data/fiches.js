@@ -20,7 +20,7 @@ const FICHES = [
     titre: "Je veux rentrer chez moi",
     categorie: "TIIBT",
     texte: "RANI SABAAAHTTTT.",
-    auteur: "Cherif"
+    auteur: "Amine"
   },
   {
     titre: "La salle de travail du premier",
