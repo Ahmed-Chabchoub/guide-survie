@@ -245,6 +245,14 @@ const FICHES = [
     texte: "Les hommes politiques doivent mentir sinon on voterait pas pour eux, basique. Si tu dis souvent que t'as un probleme avec l'alcool c'est que t'en as un, simple",
     auteur: "Ahmed et Orelsan"
   },
+{
+    titre: "la régle de la vie",
+    categorie: "Sagesse",
+    texte: "ne raconte pas tes projets, ne montre pas tous tes efforts. travaille en silence,profite de ta vie et laisse tes résultats parler à ta place",
+    auteur: "mootaz belleh"
+  },
+
+
 
 
 
