@@ -37,7 +37,7 @@ const FICHES = [
   {
     titre: "organisation",
     categorie: "Vie pratique",
-    texte: "organisez vous.",
+    texte: "Il faut bien s'oganiser dans ses études pour mieux progresser.",
     auteur: "Molka"
   },
   {
