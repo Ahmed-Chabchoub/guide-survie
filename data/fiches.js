@@ -34,6 +34,12 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
   {
+    titre: "GITHUB",
+    categorie: "GITHUB-GIT",
+    texte: "N'oubliez pas de faire git status.",
+    auteur: "Aziz"
+  },
+  {
     titre: "Dauphine files",
     categorie: "Vie pratique",
     texte: "Ne buvez pas.",
